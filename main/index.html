@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Relationship Renewal Portal 💖</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+  <div class="hearts"></div>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="Blue Yung Kai Instrumental-Downringtone.com.mp3" type="audio/mpeg">
+  </audio>
+
+  <audio id="successSound" preload="auto">
+    <source src="meldix-success-340660.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="container">
+
+    <div class="card" id="introSection">
+      <h1>Relationship Renewal Portal 💖</h1>
+      <p>
+        After reviewing cuddle history, emotional support records,
+        random arguments, and overall cuteness...
+      </p>
+      <p>
+        We are pleased to inform you that your
+        Girlfriend Contract is eligible for renewal 😌
+      </p>
+      <p>
+        To continue, please complete the Human Verification Test.
+      </p>
+      <button class="btn primary" onclick="startPuzzle()">
+        Start Verification 💘
+      </button>
+    </div>
+
+    <div class="card hidden" id="puzzleSection">
+      <h1>Human Verification Test 🧩</h1>
+      <p>
+        Rearrange the image correctly to prove
+        you are the cutest human alive.
+      </p>
+      
+      <div class="puzzle-grid" id="puzzleGrid"></div>
+
+      <div id="successText" class="hidden success">
+        Verification Complete ✅
+      </div>
+
+      <button id="nextBtn" class="btn primary hidden">
+        Proceed To Agreement →
+      </button>
+    </div>
+
+    <div class="card hidden" id="questionSection">
+      <h1>Important Question 😌</h1>
+      <p>
+        Are you ready to sign this legally binding
+        relationship contract?
+      </p>
+      <div class="btn-area">
+        <button class="btn" id="yesBtn">YES 💖</button>
+        <button class="btn" id="noBtn">NO ❌</button>
+      </div>
+    </div>
+
+    <div class="card hidden" id="contractSection">
+      <h1>Official Agreement 📜</h1>
+      <div class="contract">
+        <h3>Relationship Renewal Contract 2026</h3>
+        <ol>
+          <li>Unlimited cuddles shall be provided whenever emotionally required.</li>
+          <li>Ignoring reels without reacting is considered emotional damage.</li>
+          <li>Random attitude is permitted but compensation hugs are mandatory.</li>
+          <li>Boyfriend reserves rights to excessive love and annoying affection.</li>
+          <li>The girlfriend agrees to remain cute, dramatic, and lovable forever.</li>
+        </ol>
+      </div>
+
+      <div class="signature">
+        <p>Type your beautiful name below to officially renew the contract 💖</p>
+        <input type="text" id="nameInput" placeholder="Enter your name here..." autocomplete="off">
+        <button class="btn primary" id="renewBtn">
+          Officially Renew Contract 💘
+        </button>
+      </div>
+    </div>
+
+    <div class="card hidden final-screen" id="finalSection">
+      <h2>Thanks For Renewing The Contract 💖</h2>
+      <p class="love">You are the best, love you meri jaan ❤️</p>
+      <br>
+      <p>
+        Relationship Status:<br>
+        <strong>Successfully Extended Forever ♾️</strong>
+      </p>
+    </div>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
